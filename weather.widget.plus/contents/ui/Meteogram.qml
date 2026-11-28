@@ -717,6 +717,18 @@ import "../code/icons.js" as IconTools
         }
     }
 
+    MeteogramCrosshair {
+        z: 2
+        anchors.fill: bufferArea
+        model: hourGridModel
+        temperatureType: meteogram.temperatureType
+        pressureType: meteogram.pressureType
+        windSpeedType: meteogram.windSpeedType
+        precType: meteogram.precType
+        temperatureColor: meteogram.temperatureWarmColor
+        pressureColor: meteogram.pressureColor
+    }
+
     function repaintCanvas() {
         meteogramCanvasWarmTemp.requestPaint()
         meteogramCanvasColdTemp.requestPaint()
@@ -776,6 +788,7 @@ import "../code/icons.js" as IconTools
                                          isDaytime: obj.isDaytime,
                                          temperature: airtmp,
                                          precipitationAvg: parseFloat(prec / differenceHours).toFixed(1),
+                                         precipitationRaw: prec / differenceHours,
                                          // precipitationLabel: precType === 1 ? "in" : "mm",
                                          // precipitationLabel: (counter === 1) ? precType === 1 ? "in" : "mm" : "",
                                          // precipitationMax: precType === 1 ? parseFloat((prec / differenceHours) / 25.4).toFixed(1) : parseFloat(prec / differenceHours).toFixed(1),
