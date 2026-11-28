@@ -31,6 +31,7 @@ KCM.SimpleKCM {
     // property alias cfg_precLabelVisChoice: precLabelVisChoice.checked
 
     property int cfg_hourSpanOm
+    property int cfg_forecastDaysOm
     property int cfg_widgetWidth
     property int cfg_widgetHeight
     property int cfg_widgetWidthInTray
@@ -523,6 +524,43 @@ KCM.SimpleKCM {
             anchors.top: hourSpanOmLabel.top
             anchors.left: hourSpanOm.right
             anchors.leftMargin: 5
+        }
+
+        Label {
+            id: forecastDaysOmLabel
+            text: i18n("Open-Meteo forecast days") + ":"
+            Layout.alignment: Qt.AlignVCenter | Qt.AlignRight
+        }
+
+        SpinBox {
+            id: forecastDaysOm
+            live: true
+            Layout.alignment: Qt.AlignVCenter
+            stepSize: 1
+            // 8 is the minimum: the meteogram can show up to 144 hours
+            // starting at any hour of the first day, which needs 169 hours.
+            // Open-Meteo allows at most 16.
+            from: 8
+            to: 16
+            value: cfg_forecastDaysOm
+            onValueChanged: {
+                cfg_forecastDaysOm = forecastDaysOm.value
+            }
+
+            contentItem: TextInput {
+                text: forecastDaysOm.value
+                horizontalAlignment: Qt.AlignLeft
+                verticalAlignment: Qt.AlignVCenter
+                color: Kirigami.Theme.textColor
+                selectionColor: Kirigami.Theme.highlightColor
+                leftPadding: 8
+                rightPadding: 2
+            }
+        }
+
+        Label {
+            text: i18nc("days", "days")
+            Layout.alignment: Qt.AlignVCenter | Qt.AlignLeft
         }
 
         Item {

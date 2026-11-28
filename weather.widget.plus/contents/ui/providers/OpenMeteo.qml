@@ -13,7 +13,12 @@ Item {
     property string providerId: 'om'
     // property string creditLink: 'https://open-meteo.com/'
     property string urlPrefixOm: 'https://api.open-meteo.com/v1/forecast?'
-    property string urlSuffixOm: '&daily=sunrise,sunset&hourly=temperature_2m,pressure_msl,precipitation,wind_speed_10m,wind_direction_10m,weather_code&current=temperature_2m,weather_code,pressure_msl,cloud_cover,relative_humidity_2m,wind_speed_10m,wind_direction_10m&timezone=GMT&forecast_days=8&wind_speed_unit=ms'
+    // A function rather than a bound property: when the forecast days setting
+    // changes, main.qml reloads straight away, and a binding here might not
+    // have updated yet, so the reload would still request the old length.
+    function urlSuffixOm() {
+        return '&daily=sunrise,sunset&hourly=temperature_2m,pressure_msl,precipitation,wind_speed_10m,wind_direction_10m,weather_code&current=temperature_2m,weather_code,pressure_msl,cloud_cover,relative_humidity_2m,wind_speed_10m,wind_direction_10m&timezone=GMT&forecast_days=' + main.forecastDaysOm + '&wind_speed_unit=ms'
+    }
 
     property bool weatherDataFlag: false
     property bool sunRiseSetFlag: false
@@ -29,7 +34,7 @@ Item {
     }
 
     function getCreditLink(placeIdentifier) {
-        var weatherURLTest = urlPrefixOm + placeIdentifier + urlSuffixOm
+        var weatherURLTest = urlPrefixOm + placeIdentifier + urlSuffixOm()
         var creditLink = weatherURLTest
         return creditLink
     }
@@ -46,7 +51,7 @@ Item {
         weatherDataFlag = false
         sunRiseSetFlag = false
 
-        var weatherURL = urlPrefixOm + placeIdentifier + urlSuffixOm
+        var weatherURL = urlPrefixOm + placeIdentifier + urlSuffixOm()
         if (! useOnlineWeatherData) {
             weatherURL = Qt.resolvedUrl('../../code/weather/weather.json')
         }

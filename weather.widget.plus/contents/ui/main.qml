@@ -90,6 +90,15 @@ PlasmoidItem {
     property int widgetWidthInTray: plasmoid.configuration.widgetWidthInTray
     property int widgetHeightInTray: plasmoid.configuration.widgetHeightInTray
     property int hourSpanOm: plasmoid.configuration.hourSpanOm
+    property int forecastDaysOm: plasmoid.configuration.forecastDaysOm
+
+    onForecastDaysOmChanged: {
+        if (loadingDataComplete === true) {
+            dbgprint2('Forecast days changed')
+            loadingData.failedAttemptCount = 0
+            loadDataFromInternet()
+        }
+    }
     property int widgetWidth: plasmoid.configuration.widgetWidth
     property int widgetHeight: plasmoid.configuration.widgetHeight
     property int layoutType: plasmoid.configuration.layoutType
