@@ -136,6 +136,9 @@
         <entry name="hourSpanOm" type="Int">
             <default>48</default>
         </entry>
+        <entry name="forecastDaysOm" type="Int">
+            <default>8</default>
+        </entry>
         <entry name="mgAxisFontSize" type="Int">
             <default>11</default>
         </entry>
