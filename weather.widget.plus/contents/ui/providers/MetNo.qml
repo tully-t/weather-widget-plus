@@ -292,7 +292,7 @@ Item {
         }
 
         function composeNextDayTitle(date) {
-            return Qt.locale().dayName(date.getDay(), Locale.ShortFormat) + ' ' + date.getDate() + '/' + (date.getMonth() + 1)
+            return Qt.locale().dayName(date.getDay(), Locale.ShortFormat) + ' ' + Qt.locale().toString(date, UnitUtils.getDayMonthFormat(Qt.locale().dateFormat(Locale.ShortFormat)))
         }
 
         function successSRAS(jsonString) {

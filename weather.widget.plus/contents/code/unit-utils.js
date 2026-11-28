@@ -129,6 +129,17 @@ function getAmOrPm(hourNumber) {
 
 
 /*
+ * DATES
+ */
+
+// Day and month in the order of the user's short date format, without the
+// year: "M/d/yy" gives "M/d", "dd.MM.yy" gives "dd.MM", "yyyy-MM-dd" gives
+// "MM-dd". Takes Qt.locale().dateFormat(Locale.ShortFormat).
+function getDayMonthFormat(shortDateFormat) {
+    return shortDateFormat.replace(/^y+[^dMy]*/, '').replace(/[^dMy]*y+/, '')
+}
+
+/*
  * TIMEZONE
  */
 var TimezoneType = {
