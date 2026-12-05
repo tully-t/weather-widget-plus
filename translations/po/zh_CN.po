@@ -1,94 +1,85 @@
-# Translation of weatherWidget-2 in plasma_applet_org.kde.weatherWidget_zh_CN
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
+# Translation of plus in zh_CN
+# Copyright (C) 2026
+# This file is distributed under the same license as the plus package.
 # 吴相东 <wuxiangdong156@gmail.com>, 2016.
 #
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: 1.0\n"
+"Project-Id-Version: plus\n"
 "Report-Msgid-Bugs-To: https://github.com/tully-t/weather-widget-plus\n"
 "POT-Creation-Date: 2026-04-12 13:18-0700\n"
-"PO-Revision-Date: 2022-01-03 22:17+0000\n"
-"Last-Translator: 吴相东 <wuxiangdong156@gmail.com>\n"
-"Language-Team: 吴相东 <wuxiangdong156@gmail.com>\n"
+"PO-Revision-Date: 2026-12-05 08:19+0800\n"
+"Last-Translator: tjw123hh <tjw123hh@outlook.com>\n"
+"Language-Team: tjw123hh <tjw123hh@outlook.com>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.3\n"
 
 #: ../../weather.widget.plus/metadata.desktop
 msgid "Weather Widget Plus"
-msgstr ""
+msgstr "天气小部件+"
 
 #: ../../weather.widget.plus/metadata.desktop
 msgid "Plasmoid showing weather information"
-msgstr ""
+msgstr "用于展示天气信息的 Plasmoid"
 
 #: ../../weather.widget.plus/contents/code/data-loader.js
 msgid "%1 min ago"
-msgstr ""
+msgstr "%1 分前"
 
 #: ../../weather.widget.plus/contents/code/data-loader.js
 msgid "%1 hrs ago"
-msgstr ""
+msgstr "%1 小时前"
 
 #: ../../weather.widget.plus/contents/code/data-loader.js
 msgid "%1 days ago"
-msgstr ""
+msgstr "%1 天前"
 
 #: ../../weather.widget.plus/contents/code/data-loader.js
 msgid "long ago"
-msgstr ""
+msgstr "很久之前"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "°C"
-msgstr "摄氏度"
+msgstr "°C"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "°F"
-msgstr "华氏度"
+msgstr "°F"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "K"
-msgstr ""
+msgstr "K"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "inHg"
-msgstr "英寸汞柱"
+msgstr "inHg"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "mmHg"
-msgstr "毫米汞柱"
+msgstr "mmHg"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "hPa"
-msgstr "百帕"
+msgstr "hPa"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "mph"
-msgstr "英里/时"
+msgstr "mph"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "km/h"
-msgstr "公里/时"
+msgstr "km/h"
 
-#: ../../weather.widget.plus/contents/code/unit-utils.js
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/code/unit-utils.js ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "m/s"
-msgstr "米/秒"
+msgstr "m/s"
 
 #: ../../weather.widget.plus/contents/config/config.qml
 msgid "Location"
-msgstr "位置"
+msgstr "地点"
 
 #: ../../weather.widget.plus/contents/config/config.qml
 msgid "Appearance"
@@ -98,11 +89,9 @@ msgstr "外观"
 msgid "Layout"
 msgstr "布局"
 
-#: ../../weather.widget.plus/contents/config/config.qml
-#: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
-#: ../../weather.widget.plus/contents/ui/FullRepresentationInTray.qml
+#: ../../weather.widget.plus/contents/config/config.qml ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml ../../weather.widget.plus/contents/ui/FullRepresentationInTray.qml
 msgid "Meteogram"
-msgstr ""
+msgstr "气象图"
 
 #: ../../weather.widget.plus/contents/config/config.qml
 msgid "Units"
@@ -111,62 +100,60 @@ msgstr "单位"
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgctxt "Use default font"
 msgid "Default"
-msgstr ""
+msgstr "默认"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Widget font"
-msgstr ""
+msgstr "小部件字体"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Text size mode"
-msgstr ""
+msgstr "字体大小模式"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Automatic fit"
-msgstr ""
+msgstr "自动"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Exact size"
-msgstr ""
+msgstr "精确大小"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Text size"
-msgstr ""
+msgstr "字体大小"
 
-#: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
-#: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
-#: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
+#: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgctxt "pixels"
 msgid "px"
-msgstr ""
+msgstr "像素"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Text visible"
-msgstr ""
+msgstr "显示文本"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Text drop shadow"
-msgstr ""
+msgstr "文字阴影"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Icon size mode"
-msgstr ""
+msgstr "图标大小模式"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Icon size"
-msgstr ""
+msgstr "图标大小"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Icon visible"
-msgstr ""
+msgstr "显示图标"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "Icon drop shadow"
-msgstr ""
+msgstr "图标阴影"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgid "System tray timeout"
-msgstr ""
+msgstr "系统托盘超时"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigAppearance.qml
 msgctxt "Abbreviation for seconds"
@@ -175,19 +162,19 @@ msgstr "秒"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Layout type"
-msgstr ""
+msgstr "布局类型"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Horizontal"
-msgstr "水平"
+msgstr "横向"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Layout type is not available in the system tray"
-msgstr ""
+msgstr "布局类型不可用于系统托盘中"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Vertical"
-msgstr "垂直"
+msgstr "纵向"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Compact"
@@ -195,40 +182,39 @@ msgstr "紧凑"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Widget order"
-msgstr ""
+msgstr "布局顺序"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Icon first"
-msgstr ""
+msgstr "图标在前"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
-msgid ""
-"Widget order is not available in either the system tray or the Compact layout"
-msgstr ""
+msgid "Widget order is not available in either the system tray or the Compact layout"
+msgstr "布局顺序不可用于系统托盘中与启用“紧凑”布局模式时"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Text first"
-msgstr ""
+msgstr "文本在前"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Top Margin"
-msgstr ""
+msgstr "上边距"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Left Margin"
-msgstr ""
+msgstr "左边距"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Inner Margin"
-msgstr ""
+msgstr "内间距"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Right Margin"
-msgstr ""
+msgstr "右边距"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLayout.qml
 msgid "Bottom Margin"
-msgstr ""
+msgstr "下边距"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Source"
@@ -237,362 +223,238 @@ msgstr "来源"
 #. i18n("Place Identifier") });
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "City Name"
-msgstr ""
+msgstr "地点"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Action"
-msgstr "动作"
+msgstr "操作"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Reload interval"
-msgstr ""
+msgstr "刷新间隔"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgctxt "Abbreviation for minutes"
 msgid "min"
-msgstr "分钟"
+msgstr "分"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Middle-click the widget to reload manually"
-msgstr ""
+msgstr "鼠标中键点击小部件可以手动刷新"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Plasmoid version"
-msgstr ""
+msgstr "Plasmoid 版本"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Weather icons created by Erik Flowers"
-msgstr ""
+msgstr "天气图标由 Erik Flowers 创作"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Met.no forecast data provided by The Norwegian Meteorological Institute"
-msgstr ""
+msgstr "Met.no 预报数据由挪威气象研究院提供"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Sunrise/sunset data provided by Sunrise - Sunset"
-msgstr ""
+msgstr "日出、日落数据由 Sunrise - Sunset 提供"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "OWM forecast data provided by OpenWeather"
-msgstr ""
+msgstr "OWM 预报数据由 OpenWeather 提供"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "OM forecast data provided by Open-Meteo"
-msgstr ""
+msgstr "OM 预报数据由 Open-Meteo 提供"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Add OpenWeather Map Location"
-msgstr ""
+msgstr "添加 OpenWeather 地点"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Paste URL here"
-msgstr "在此粘贴网址"
+msgstr "在此处粘贴 URL"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Find your city ID by searching here"
-msgstr ""
+msgstr "在下面的网站搜索城市 ID"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid ""
 "and then paste the whole URL into the corresponding field\n"
 "e.g. https://old.openweathermap.org/city/2946447 for Bonn, Germany"
 msgstr ""
+"然后把完整的 URL 粘贴到相应字段\n"
+"例如，德国波恩的 URL 是 https://old.openweathermap.org/city/2946447"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Add Met.no Map Location"
-msgstr ""
+msgstr "添加 Met.no 地点"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Latitude"
-msgstr "Latitude"
+msgstr "纬度"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Longitude"
-msgstr "长身材"
+msgstr "经度"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Altitude"
-msgstr ""
+msgstr "海拔"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
-#: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
+#: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "Timezone"
-msgstr ""
+msgstr "时区"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Find your city data by searching here"
-msgstr ""
+msgstr "在下面的网站搜索地区数据"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "and then paste the appropriate data into the corresponding fields"
-msgstr ""
+msgstr "然后把合适的数据粘贴到相应字段"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "e.g. Latitude: 19.4284 Longitude: -99.1276 Altitude: 2240"
-msgstr ""
+msgstr "例如，墨西哥墨西哥城对应的数据是"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "for Mexico City, Mexico"
-msgstr ""
+msgstr "纬度：19.4284 经度：-99.1276 海拔：2240"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid " (Maximum of 4 decimal places)"
-msgstr ""
+msgstr "（最多 4 位小数）"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Add Open-Meteo Map Location"
-msgstr ""
+msgstr "添加 Open-Meteo 地点"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Desktop mode"
-msgstr ""
+msgstr "桌面模式"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Icon"
-msgstr ""
+msgstr "图标"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Meteogram width"
-msgstr ""
+msgstr "气象图宽度"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Meteogram height"
-msgstr ""
+msgstr "气象图高度"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Meteogram width in tray"
-msgstr ""
+msgstr "托盘中气象图宽度"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Meteogram height in tray"
-msgstr ""
+msgstr "托盘中气象图高度"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Open-Meteo forecast length"
-msgstr ""
+msgstr "Open-Meteo 预报时长"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgctxt "hours"
 msgid "hrs"
-msgstr ""
+msgstr "小时"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Weekly forecast visible"
-msgstr ""
+msgstr "显示整周预报"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Trailing zeroes visible"
-msgstr ""
+msgstr "显示表示分钟的末尾 0"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Vertical axis font size"
-msgstr ""
+msgstr "纵轴字体大小"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Time font size"
-msgstr ""
+msgstr "时间字体大小"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigMeteogram.qml
 msgid "Trailing zeroes font size"
-msgstr ""
+msgstr "末尾 0 字体大小"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "Temperature"
-msgstr ""
+msgstr "温度"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "Pressure"
-msgstr ""
+msgstr "气压"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "Precipitation"
-msgstr ""
+msgstr "降水量"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "mm"
-msgstr ""
+msgstr "mm"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "in"
-msgstr ""
+msgstr "in"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "Wind speed"
-msgstr ""
+msgstr "风速"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "My local-time"
 msgstr "本地时间"
 
-#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
-#: ../../weather.widget.plus/contents/ui/FullRepresentationInTray.qml
-#: ../../weather.widget.plus/contents/ui/FullRepresentation.qml
-#: ../../weather.widget.plus/contents/ui/providers/OpenWeatherMap.qml
+#: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml ../../weather.widget.plus/contents/ui/FullRepresentationInTray.qml ../../weather.widget.plus/contents/ui/FullRepresentation.qml ../../weather.widget.plus/contents/ui/providers/OpenWeatherMap.qml
 msgid "UTC"
 msgstr "UTC"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigUnits.qml
 msgid "Location Timezone"
-msgstr ""
+msgstr "预报地点的时区"
 
 #: ../../weather.widget.plus/contents/ui/FullRepresentationInTray.qml
 msgid "List"
-msgstr ""
+msgstr "列表"
 
-#: ../../weather.widget.plus/contents/ui/FullRepresentationInTray.qml
-#: ../../weather.widget.plus/contents/ui/FullRepresentation.qml
+#: ../../weather.widget.plus/contents/ui/FullRepresentationInTray.qml ../../weather.widget.plus/contents/ui/FullRepresentation.qml
 msgid "Reload"
-msgstr ""
+msgstr "刷新"
 
 #: ../../weather.widget.plus/contents/ui/FullRepresentation.qml
 msgid "Next Location"
-msgstr "下一个位置"
+msgstr "下一个地点"
 
 #: ../../weather.widget.plus/contents/ui/FullRepresentation.qml
 msgid "Previous Location"
-msgstr ""
+msgstr "上一个地点"
 
 #: ../../weather.widget.plus/contents/ui/main.qml
 msgid "%1 ago"
-msgstr "%1 前"
+msgstr "%1前"
 
 #: ../../weather.widget.plus/contents/ui/main.qml
 msgid "next hour"
-msgstr ""
+msgstr "一小时后"
 
 #: ../../weather.widget.plus/contents/ui/providers/MetNo.qml
 msgid "Forecast data provided by Met.no"
-msgstr ""
+msgstr "预报数据由 Met.no 提供"
 
 #: ../../weather.widget.plus/contents/ui/providers/OpenMeteo.qml
 msgid "Forecast data provided by Open-Meteo"
-msgstr ""
+msgstr "预报数据由 Open-Meteo 提供"
 
 #: ../../weather.widget.plus/contents/ui/providers/OpenWeatherMap.qml
 msgid "Forecast data provided by OpenWeather"
-msgstr ""
-
-#~ msgid "Plasmoid showing weather information from Met.no server"
-#~ msgstr "添加 Open Weather Map"
-
-#~ msgid "near future"
-#~ msgstr "不久后"
-
-#~ msgid "General"
-#~ msgstr "常规"
-
-#~ msgid "NOTE: Setting layout type for in-tray plasmoid has no effect."
-#~ msgstr "注意:设置布局类型对系统托盘里的部件无效."
-
-#~ msgid "In-Tray Settings"
-#~ msgstr "托盘部件设置"
-
-#~ msgid ""
-#~ "NOTE: After this timeout widget will be hidden in system tray until "
-#~ "refreshed. You can always set the widget to be always \"Shown\" in system "
-#~ "tray \"Entries\" settings."
-#~ msgstr ""
-#~ "注意: 过了此时间后部件将会被隐藏至托盘中,直到天气更新后重新显示.你可以通过"
-#~ "系统托盘 \"项目\"设置中将其设置为总是显示."
-
-#~ msgid "Place Identifier"
-#~ msgstr "地区ID"
-
-#~ msgid "Displayed as"
-#~ msgstr "显示名称"
-
-#~ msgid "Miscellaneous"
-#~ msgstr "杂项"
-
-#~ msgid "Change Displayed As"
-#~ msgstr "显示名称"
-
-#~ msgid "Enter place alias"
-#~ msgstr "输入城市名称"
-
-#~ msgid "Add Open Weather Map Place"
-#~ msgstr "添加 Open Weather Map"
-
-#~ msgid "City alias"
-#~ msgstr "城市名称"
-
-#~ msgid ""
-#~ "...and paste here the whole URL\n"
-#~ "e.g. http://openweathermap.org/city/2946447 for Bonn, Germany."
-#~ msgstr ""
-#~ "在此粘贴网址\n"
-#~ "例如: http://openweathermap.org/city/2946447 德国,波恩."
-
-#~ msgid "Add Met.no Map Place"
-#~ msgstr "添加 Met.no"
-
-#~ msgid "Plasmoid showing weather information from met.no server"
-#~ msgstr "添加 Open Weather Map"
-
-#~ msgid "Layout type:"
-#~ msgstr "布局类型:"
-
-#~ msgid "Active timeout:"
-#~ msgstr "显示时间:"
-
-#~ msgid "Find your city ID by searching here:"
-#~ msgstr "搜索这里找到你的城市ID:"
-
-#~ msgid "Plasmoid version:"
-#~ msgstr "部件版本:"
-
-#~ msgid "Reload interval:"
-#~ msgstr "载入间隔:"
-
-#~ msgid "Temperature:"
-#~ msgstr "温度:"
-
-#~ msgid "Pressure:"
-#~ msgstr "气压:"
-
-#~ msgid "Wind speed:"
-#~ msgstr "风速"
-
-#~ msgid "Timezone:"
-#~ msgstr "时区:"
-
-#~ msgid "Resume Updating"
-#~ msgstr "恢复"
-
-#~ msgid "Pause Updating"
-#~ msgstr "暂停"
-
-#~ msgid "today"
-#~ msgstr "今天"
-
-#~ msgid "Offline mode"
-#~ msgstr "离线模式"
-
-#~ msgid "Loading image..."
-#~ msgstr "载入图片中..."
-
-#~ msgid "Render meteogram for yr.no"
-#~ msgstr "绘制 yr.no 天气图表"
-
-#~ msgid "Add yr.no Place"
-#~ msgstr "添加 yr.no"
-
-#~ msgid ""
-#~ "Find your town string in yr.no (english version)\n"
-#~ "and use the URL from your browser to add a new location. E.g. paste "
-#~ "this:\n"
-#~ "http://www.yr.no/place/Germany/North_Rhine-Westphalia/Bonn/"
-#~ msgstr ""
-#~ "在 yr.no 中找到您城市的英文字串\n"
-#~ "并从您的浏览器中使用该 URL 加入新位置。例如:\n"
-#~ "http://www.yr.no/place/Germany/North_Rhine-Westphalia/Bonn/"
-
-#~ msgid "humidity"
-#~ msgstr "湿度"
-
-#~ msgid "clouds"
-#~ msgstr "云"
+msgstr "预报数据由 OpenWeather 提供"
