@@ -282,7 +282,9 @@ msgstr "在下面的网站搜索城市 ID"
 msgid ""
 "and then paste the whole URL into the corresponding field\n"
 "e.g. https://old.openweathermap.org/city/2946447 for Bonn, Germany"
-msgstr "然后把完整的 URL 粘贴到相应字段例如，德国波恩的 URL 是 https://old.openweathermap.org/city/2946447"
+msgstr ""
+"然后把完整的 URL 粘贴到相应字段\n"
+"例如，德国波恩的 URL 是 https://old.openweathermap.org/city/2946447"
 
 #: ../../weather.widget.plus/contents/ui/config/ConfigLocation.qml
 msgid "Add Met.no Map Location"
